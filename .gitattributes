@@ -1,0 +1,3 @@
+# Script bash PHẢI giữ kết thúc dòng LF, nếu không Git Bash sẽ báo lỗi $'\r'
+*.sh  text eol=lf
+*.tpl text eol=lf
